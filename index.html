@@ -9,6 +9,13 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="styles.css">
+  <script type="importmap">
+  {
+    "imports": {
+      "@vercel/analytics": "https://esm.sh/@vercel/analytics@2.0.1"
+    }
+  }
+  </script>
 </head>
 <body>
   <nav class="navbar" id="navbar">
@@ -295,5 +302,6 @@ international audience.</li>
   </footer>
 
   <script src="script.js"></script>
+  <script type="module" src="analytics.mjs"></script>
 </body>
 </html>
